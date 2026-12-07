@@ -1,0 +1,6 @@
+/* The extra specificity covers common site rules such as #article .body. */
+:is(#edge-copy-selection, :root),
+:is(#edge-copy-selection, :root) :is(#edge-copy-text, *) {
+  -webkit-user-select: text !important;
+  user-select: text !important;
+}

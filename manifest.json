@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "网页复制粘贴",
+  "version": "1.0.0",
+  "description": "在你开启的网站上恢复文字选择、复制、剪切、粘贴和浏览器右键菜单。",
+  "permissions": ["activeTab", "scripting"],
+  "optional_host_permissions": ["http://*/*", "https://*/*"],
+  "background": { "service_worker": "action.js" },
+  "action": { "default_title": "网页复制粘贴" }
+}
